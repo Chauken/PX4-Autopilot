@@ -1,3 +1,4 @@
+#include <cstdint>
 /****************************************************************************
  *
  *   Copyright (C) 2015-2022 PX4 Development Team. All rights reserved.
